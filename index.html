@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хата Пельменей</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <div class="header">
+    <div class="icon">
+      <img src="https://cdn.discordapp.com/icons/1565002214022324324/0b6054df9a2501b95ea27400534bdf22.png?size%3D1024" alt="Иконка сервера">
+    </div>
+
+    <h1>Хата Пельменей</h1>
+
+    <div class="join-server-button">
+      <a href="https://discord.gg/nMk24VJt4y"
+         target="_blank"
+         rel="noopener noreferrer"
+         title="Присоединиться к серверу">
+        <i data-lucide="link"></i>
+      </a>
+    </div>
+  </div>
+
+  <p>
+    <b>Хата Пельменей</b> — это Discord-сервер, где каждый найдёт что-то интересное для себя! Здесь можно общаться, знакомиться с новыми людьми, делиться мемами, картинками и видео, играть, обсуждать разные темы и просто приятно проводить время. У нас нет строгой тематики — здесь есть место всему понемногу. Заходи, располагайся и становись частью нашей компании!
+  </p>
+
+  <div class="content">
+
+    <div class="ourmail">
+      <button onclick="copyText(this)" title="Скопировать почту" class="mail">
+        45hatapelmeney.ds@gmail.com
+      </button>
+
+      <br>
+      Google почта нашего сервера
+      <br><br>
+
+      <a href="https://mail.google.com/mail/?view=cm&to=45hatapelmeney.ds@gmail.com"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="mail-button">
+        <i data-lucide="mail"></i>
+        <span>Написать</span>
+      </a>
+    </div>
+
+    <div class="povishenie">
+      <div class="title">Заявка на повышение</div>
+      Заполни всю заявку на повышение здесь:
+      <br><br>
+
+      <a href="https://forms.gle/N9dQHjzbfbxLWePy9"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="open-form-button">
+        <i data-lucide="external-link"></i>
+        <span>Открыть форму</span>
+      </a>
+    </div>
+
+    <div class="profiles">
+      <div class="ptitle">Владельцы сервера</div>
+      Наши профили в Discord
+      <br><br>
+
+      <div class="profile-buttons">
+
+        <a href="https://discord.com/users/1088755599526862879"
+           target="_blank" rel="noopener noreferrer" class="artem-button">
+          <img src="https://cdn.discordapp.com/avatars/1088755599526862879/94579af14e120f7acab203d55450f59d.webp?size=100">
+          <span>✧ .𝖑.𝖚.𝖓.𝖆.𝖗. ☪</span>
+        </a>
+
+        <a href="https://discord.com/users/1454222919562690696"
+           target="_blank" rel="noopener noreferrer" class="vova-button">
+          <img src="https://cdn.discordapp.com/avatars/1454222919562690696/ac2c35fa2395af2121ae7e6577b203fa.webp?size=100">
+          <span>∅@Am0gusik∅</span>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function copyText(button) {
+      const originalText = button.textContent;
+
+      navigator.clipboard.writeText("45hatapelmeney.ds@gmail.com")
+        .then(() => {
+          button.textContent = "Скопировано!";
+
+          setTimeout(() => {
+            button.textContent = originalText;
+          }, 1000);
+        });
+    }
+
+    lucide.createIcons();
+  </script>
+</body>
+</html>
