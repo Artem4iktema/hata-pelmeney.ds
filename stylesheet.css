@@ -219,7 +219,8 @@ p {
 /* КНОПКИ НА ВСЮ ШИРИНУ КАРТОЧЕК */
 
 .ourmail .mail-button,
-.povishenie .open-form-button, .povishenie .open-anketa-button {
+.povishenie .open-form-button,
+.povishenie .open-anketa-button {
     display: flex;
     width: 100%;
     box-sizing: border-box;
