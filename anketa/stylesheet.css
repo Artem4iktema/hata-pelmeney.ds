@@ -308,14 +308,31 @@ p {
 }
 
 .confirm-buttons button {
+    all: unset;
     padding: 10px 18px;
-    border: 1px solid #ffe0c080;
-    border-radius: 12px;
-    color: #ffe0c0;
-    background: #100c08;
+    border-radius: 20px;
     cursor: pointer;
+    transition: 
+        background-color 0.2s ease,
+        color 0.2s ease;
 }
 
-.confirm-buttons button:hover {
-    background: #38291d;
+.confirm-buttons .cancel-clear {
+    color: #201810;
+    background: #ffe0c0;
+}
+
+.confirm-buttons .confirm-clear {
+    color: #ffc0c0;
+    background: #201010;
+}
+
+.confirm-buttons .cancel-clear:hover {
+    color: #ffe0c0;
+    background: #201810;
+}
+
+.confirm-buttons .confirm-clear:hover {
+    color: #201010;
+    background: #ffc0c0;
 }
