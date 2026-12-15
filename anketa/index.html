@@ -1,230 +1,250 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Заявка на повышение</title>
-  <link rel="stylesheet" href="stylesheet.css">
-  <script src="https://unpkg.com/lucide@latest"></script>
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Заявка на повышение</title>
+    <link rel="stylesheet" href="stylesheet.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
 
-<body>
-  <div class="header">
-    <div class="icon">
-      <img src="https://cdn.discordapp.com/icons/1565002214022324324/0b6054df9a2501b95ea27400534bdf22.png?size%3D1024" alt="Иконка сервера">
+  <body>
+    <div class="header">
+      <div class="icon">
+        <img
+          src="https://cdn.discordapp.com/icons/1565002214022324324/0b6054df9a2501b95ea27400534bdf22.png?size%3D1024"
+          alt="Иконка сервера"
+        />
+      </div>
+
+      <h1>Заявка на повышение</h1>
+
+      <div class="home-button">
+        <a
+          href="../"
+          rel="noopener noreferrer"
+          title="Назад в главную страницу"
+        >
+          <i data-lucide="home"></i>
+        </a>
+      </div>
     </div>
 
-    <h1>Заявка на повышение</h1>
+    <p>
+      <b>Это все не так просто!</b> Быть модератором/админом - это не
+      понтоваться, не наглеть и не делаться крутым. Это значит помогать серверу,
+      владельцам, другим игрокам, управление им и все прочее.<br />
+      Заполняй заявку если уверен, что хочешь повышения с игрока главнее.<br />
+      <span style="color: #ff8080; font-weight: bolder">*</span> - символ,
+      который означает что вопрос обязательный. Если поле с таким символом
+      останется пустым, заявка автоматически аннулируется.
+    </p>
 
-    <div class="home-button">
-      <a href="../"
-         rel="noopener noreferrer"
-         title="Назад в главную страницу">
-        <i data-lucide="home"></i>
-      </a>
-    </div>
-  </div>
+    <form id="application-form">
+      <div class="questions">
+        <ol>
+          <li>
+            Ваш ник в Discord
+            <span style="color: #ff8080; font-weight: bolder">*</span>
 
-  <p>
-    <b>Это все не так просто!</b> Быть модератором/админом - это не понтоваться, не наглеть и не делаться крутым. Это значит помогать серверу, владельцам, другим игрокам, управление им и все прочее.<br>
-    Заполняй заявку если уверен, что хочешь повышения с игрока главнее.<br>
-    <span style="color: #ff8080; font-weight: bolder;">*</span> - символ, который означает что вопрос обязательный. Если поле с таким символом останется пустым, заявка автоматически аннулируется.
-  </p>
+            <div class="answer">
+              <div class="suffix">@</div>
+              <input type="text" placeholder="Ник" class="username" />
+            </div>
+          </li>
+          <li>
+            Ваш возраст
+            <p>
+              Можно точный (например: 13), можно неточно (например:
+              приблизительно - 10-15, словами - почти подросток, год рождения -
+              2013, младшеклассник (1-4 класс), старшеклассник (5-11 класс),
+              ученик (1-11 класс), студент)
+            </p>
 
-<form id="application-form">
-  <div class="questions">
-    <ol>
-      <li>
-        Ваш ник в Discord <span style="color: #ff8080; font-weight: bolder;">*</span>
+            <div class="answer">
+              <input type="text" placeholder="Возраст" class="age" />
+            </div>
+          </li>
+          <li>
+            Ваше имя
 
-        <div class="answer">
-          <div class="suffix">@</div>
-          <input type="text" placeholder="Ник" class="username">
-        </div>
-      </li>
-      <li>
-        Ваш возраст
-        <p>
-          Можно точный (например: 13), можно неточно (например: приблизительно - 10-15, словами - почти подросток, год рождения - 2013, младшеклассник (1-4 класс), старшеклассник (5-11 класс), ученик (1-11 класс), студент)
-        </p>
+            <div class="answer">
+              <input type="text" placeholder="Имя" class="name" />
+            </div>
+          </li>
+          <li>
+            До кого хотите повыситься?
+            <span style="color: #ff8080; font-weight: bolder">*</span>
+            <p>До модератора или админа</p>
 
-        <div class="answer">
-          <input type="text" placeholder="Возраст" class="age">
-        </div>
-      </li>
-      <li>
-        Ваше имя
+            <div class="answer">
+              <input type="text" placeholder="До ..." class="stair" />
+            </div>
+          </li>
+          <li>
+            Опишите себя
+            <span style="color: #ff8080; font-weight: bolder">*</span>
+            <p>Качества и характер</p>
 
-        <div class="answer">
-          <input type="text" placeholder="Имя" class="name">
-        </div>
-      </li>
-      <li>
-        До кого хотите повыситься? <span style="color: #ff8080; font-weight: bolder;">*</span>
-        <p>
-          До модератора или админа
-        </p>
+            <div class="answer">
+              <input type="text" placeholder="Я ..., ..." class="character" />
+            </div>
+          </li>
+          <li>
+            Зачем и почему хотите повыситься?
+            <span style="color: #ff8080; font-weight: bolder">*</span>
 
-        <div class="answer">
-          <input type="text" placeholder="До ..." class="stair">
-        </div>
-      </li>
-      <li>
-        Опишите себя <span style="color: #ff8080; font-weight: bolder;">*</span>
-        <p>
-          Качества и характер
-        </p>
+            <div class="answer">
+              <input
+                type="text"
+                placeholder="Я хочу быть ... потому что .... Я буду ..."
+                class="why"
+              />
+            </div>
+          </li>
+          <li>
+            Что вы можете/умеете?
+            <span style="color: #ff8080; font-weight: bolder">*</span>
+            <p>
+              1. Прочитали правила? 2. Управлять сервером 3. Часто появляться на
+              сервере 4. Обдумывать действия 5. Хорошо общаться 6. Уважать
+              хороших и тех кто выше вас 7. Управлять с помощью Лисички 8.
+              Сдерживать себя (свое терпение) 9. Иметь чувство юмора
+            </p>
 
-        <div class="answer">
-          <input type="text" placeholder="Я ..., ..." class="character">
-        </div>
-      </li>
-      <li>
-        Зачем и почему хотите повыситься? <span style="color: #ff8080; font-weight: bolder;">*</span>
+            <div class="answer">
+              <input
+                type="text"
+                placeholder="Да, нет, .../прочитал, умею, ..."
+                class="ican"
+              />
+            </div>
+          </li>
+        </ol>
+      </div>
 
-        <div class="answer">
-          <input type="text" placeholder="Я хочу быть ... потому что .... Я буду ..." class="why">
-        </div>
-      </li>
-      <li>
-        Что вы можете/умеете? <span style="color: #ff8080; font-weight: bolder;">*</span>
-        <p>
-          1. Прочитали правила?
-          2. Управлять сервером
-          3. Часто появляться на сервере
-          4. Обдумывать действия
-          5. Хорошо общаться
-          6. Уважать хороших и тех кто выше вас
-          7. Управлять с помощью Лисички
-          8. Сдерживать себя (свое терпение)
-          9. Иметь чувство юмора
+      <div class="form-buttons">
+        <button type="submit" class="sumbit-button">
+          <i data-lucide="check"></i>
+          <span>Отправить</span>
+        </button>
 
-        </p>
+        <button type="button" class="clear-all-button" id="clear-button">
+          <i data-lucide="circle-minus"></i>
+          <span>Очистить все</span>
+        </button>
+      </div>
+    </form>
 
-        <div class="answer">
-          <input type="text" placeholder="Да, нет, .../прочитал, умею, ..." class="ican">
-        </div>
-      </li>
-    </ol>
-  </div>
-
-  <div class="form-buttons">
-    <button type="submit" class="sumbit-button">
-      <i data-lucide="check"></i>
-      <span>Отправить</span>
-    </button>
-
-    <button type="button" class="clear-all-button" id="clear-button">
-      <i data-lucide="circle-minus"></i>
-      <span>Очистить все</span>
-    </button>
-  </div>
-</form>
-
-<div class="confirm-overlay" id="confirm-dialog">
-    <div class="confirm-window">
+    <div class="confirm-overlay" id="confirm-dialog">
+      <div class="confirm-window">
         <h2>Очистить заявку?</h2>
         <p>Вы уверены, что хотите очистить все ответы?</p>
 
         <div class="confirm-buttons">
-            <button type="button" id="cancel-clear" class="cancel-clear">Отмена</button>
-            <button type="button" id="confirm-clear" class="confirm-clear">Очистить</button>
+          <button type="button" id="cancel-clear" class="cancel-clear">
+            Отмена
+          </button>
+          <button type="button" id="confirm-clear" class="confirm-clear">
+            Очистить
+          </button>
         </div>
+      </div>
     </div>
-</div>
 
-  <script>
-    const form = document.querySelector("#application-form");
-const clearButton = document.querySelector("#clear-button");
+    <script>
+          const form = document.querySelector("#application-form");
+      const clearButton = document.querySelector("#clear-button");
 
-const dialog = document.querySelector("#confirm-dialog");
-const cancelClear = document.querySelector("#cancel-clear");
-const confirmClear = document.querySelector("#confirm-clear");
+      const dialog = document.querySelector("#confirm-dialog");
+      const cancelClear = document.querySelector("#cancel-clear");
+      const confirmClear = document.querySelector("#confirm-clear");
 
-// Открытие диалога
-clearButton.addEventListener("click", () => {
-    dialog.classList.add("active");
-});
+      // Открытие диалога
+      clearButton.addEventListener("click", () => {
+          dialog.classList.add("active");
+      });
 
-// Отмена
-cancelClear.addEventListener("click", () => {
-    dialog.classList.remove("active");
-});
+      // Отмена
+      cancelClear.addEventListener("click", () => {
+          dialog.classList.remove("active");
+      });
 
-// Подтверждение очистки
-confirmClear.addEventListener("click", () => {
-    form.reset();
-    dialog.classList.remove("active");
-});
+      // Подтверждение очистки
+      confirmClear.addEventListener("click", () => {
+          form.reset();
+          dialog.classList.remove("active");
+      });
 
-// Отправка формы
+      // Отправка формы
 
-form.addEventListener("submit", async (event) => {
-    event.preventDefault();
+      form.addEventListener("submit", async (event) => {
+          event.preventDefault();
 
-    const data = {
-        username: document.querySelector(".username").value.trim(),
-        age: document.querySelector(".age").value.trim(),
-        name: document.querySelector(".name").value.trim(),
-        stair: document.querySelector(".stair").value.trim(),
-        character: document.querySelector(".character").value.trim(),
-        why: document.querySelector(".why").value.trim(),
-        ican: document.querySelector(".ican").value.trim()
-    };
+          const data = {
+              username: document.querySelector(".username").value.trim(),
+              age: document.querySelector(".age").value.trim(),
+              name: document.querySelector(".name").value.trim(),
+              stair: document.querySelector(".stair").value.trim(),
+              character: document.querySelector(".character").value.trim(),
+              why: document.querySelector(".why").value.trim(),
+              ican: document.querySelector(".ican").value.trim()
+          };
 
-    const required = [
-        "username",
-        "stair",
-        "character",
-        "why",
-        "ican"
-    ];
+          const required = [
+              "username",
+              "stair",
+              "character",
+              "why",
+              "ican"
+          ];
 
-    for (const key of required) {
-        if (!data[key]) {
-            alert("Заполните все обязательные поля!");
-            document.querySelector("." + key).focus();
-            return;
-        }
-    }
+          for (const key of required) {
+              if (!data[key]) {
+                  alert("Заполните все обязательные поля!");
+                  document.querySelector("." + key).focus();
+                  return;
+              }
+          }
 
-    const submitButton = form.querySelector(
-        'button[type="submit"]'
-    );
+          const submitButton = form.querySelector(
+              'button[type="submit"]'
+          );
 
-    submitButton.disabled = true;
+          submitButton.disabled = true;
 
-    try {
-        const response = await fetch(
-            "https://hata-pelmeney-applications.89805223226tema.workers.dev/",
-            {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify(data)
-            }
-        );
+          try {
+              const response = await fetch(
+                  "https://hata-pelmeney-applications.89805223226tema.workers.dev/",
+                  {
+                      method: "POST",
+                      headers: {
+                          "Content-Type": "application/json"
+                      },
+                      body: JSON.stringify(data)
+                  }
+              );
 
-        const result = await response.json();
+              const result = await response.json();
 
-        if (!response.ok) {
-            throw new Error(result.error || "Ошибка отправки");
-        }
+              if (!response.ok) {
+                  throw new Error(result.error || "Ошибка отправки");
+              }
 
-        alert("Заявка успешно отправлена!");
-        form.reset();
+              alert("Заявка успешно отправлена!");
+              form.reset();
+              window.open('../anketa-success')
 
-    } catch (error) {
-        console.error(error);
-        alert("Не удалось отправить заявку. Попробуйте позже.");
+          } catch (error) {
+              console.error(error);
+              alert("Не удалось отправить заявку. Попробуйте позже.");
 
-    } finally {
-        submitButton.disabled = false;
-    }
-});
+          } finally {
+              submitButton.disabled = false;
+          }
+      });
 
-    lucide.createIcons();
-  </script>
-</body>
+          lucide.createIcons();
+    </script>
+  </body>
 </html>
